@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { motion } from 'framer-motion';
 import './App.css';
 import data from './data.json';
 import { AreaChart, Area, ResponsiveContainer, YAxis, Tooltip, LineChart, Line, CartesianGrid, XAxis, Legend } from 'recharts';
