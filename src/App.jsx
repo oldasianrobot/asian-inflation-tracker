@@ -1,11 +1,9 @@
 import { useState } from 'react';
 import './App.css';
-import rawData from './data.json';
+import data from './data.json';
 import { AreaChart, Area, ResponsiveContainer, YAxis, Tooltip, LineChart, Line, CartesianGrid, XAxis, Legend } from 'recharts';
 import { TrendingUp, TrendingDown, Minus, ChevronDown } from 'lucide-react';
 import Hero from './components/Hero';
-
-const data = rawData;
 
 // Custom tooltip for sparklines
 const CustomTooltip = ({ active, payload }) => {
@@ -284,10 +282,11 @@ function App() {
 
   const getDashboardTimeframePoints = () => {
     switch (dashboardTimeframe) {
-      case '6M': return 6;
-      case '9M': return 9;
-      case '1YR': return 12;
-      default: return 3;
+      case '3M': return 4;
+      case '6M': return 7;
+      case '9M': return 10;
+      case '1YR': return 13;
+      default: return 4;
     }
   };
 
